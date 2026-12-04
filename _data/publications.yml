@@ -659,3 +659,25 @@
     - label: Link
       url: https://repositories.lib.utexas.edu/handle/2152/28353
       title: Thermodynamically consistent modeling and simulation of multiphase flows
+
+- type: patent
+  authors:
+    - name: Jiayi Huang
+    - name: Ju Liu
+      is_self: true
+    - name: Hongzhi Lan
+  title: Method and System for Vascular Modeling (血管的建模方法、装置、计算机设备和存储介质)
+  details: Patent No. ZL 2023 1 1124316.7, granted on October 30,
+  year: 2026
+  period_after_year: true
+
+- type: patent
+  authors:
+    - name: Jiayi Huang
+    - name: Ju Liu
+      is_self: true
+    - name: Hongzhi Lan
+  title: Method and System for Vascular Coordinate System Generation (血管坐标系的构建方法、装置、计算机设备和存储介质)
+  details: Patent No. ZL 2023 1 1432045.1, granted on June 23,
+  year: 2026
+  period_after_year: true

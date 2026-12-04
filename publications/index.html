@@ -21,6 +21,12 @@ description: Publications of Ju Liu.
     {% include publication.html pub=paper %}
   {% endfor %}
 
+  <h2>Patents</h2>
+  {% assign patents = site.data.publications | where: 'type', 'patent' %}
+  {% for patent in patents %}
+    {% include publication.html pub=patent %}
+  {% endfor %}
+
   <h2>Misc</h2>
   {% assign miscellaneous = site.data.publications | where: 'type', 'misc' %}
   {% for paper in miscellaneous %}

@@ -1,2 +1,6 @@
 # ju-liu.github.io
-This is Ju Liu's personal website.
+Source code and content of my personal academic website:
+
+https://ju-liu.github.io
+
+Maintained by Ju Liu.

@@ -1,7 +1,12 @@
+{% assign current_url = page.url | remove: 'index.html' %}
 <div class="header">
-	<ul class="nav nav-pills pull-right">
-		<li class="{{ page.about }}"><a href="/about" title="About">About</a></li>
-		<li class="{{ page.publications }}"><a href="/publications" title="Publications">Publications</a></li>
-	</ul>
-	<h3 class="text-muted"><a href="/">Ju Liu</a></h3>
+  <ul class="nav nav-pills pull-right">
+    <li{% if current_url == '/about/' %} class="active"{% endif %}>
+      <a href="{{ '/about/' | relative_url }}" title="About">About</a>
+    </li>
+    <li{% if current_url == '/publications/' %} class="active"{% endif %}>
+      <a href="{{ '/publications/' | relative_url }}" title="Publications">Publications</a>
+    </li>
+  </ul>
+  <h3 class="text-muted"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></h3>
 </div> <!-- /header -->

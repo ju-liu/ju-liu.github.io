@@ -18,7 +18,7 @@ h3.text-muted a:hover { text-decoration: none; color: #0088cc; }
 @supports (color: light-dark(black, white)) {
   @media screen {
     :root {
-      color-scheme: light dark;
+      color-scheme: dark;
       --color-background: light-dark(#ffffff, #121212);
       --color-text: light-dark(#333333, #dedede);
       --color-heading: light-dark(#333333, #eeeeee);

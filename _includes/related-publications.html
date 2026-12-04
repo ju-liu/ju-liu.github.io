@@ -1,0 +1,6 @@
+{% for doi in page.related_publications %}
+  {% assign paper = site.data.publications | where: 'doi', doi | first %}
+  {% if paper %}
+    {% include publication.html pub=paper related=true %}
+  {% endif %}
+{% endfor %}

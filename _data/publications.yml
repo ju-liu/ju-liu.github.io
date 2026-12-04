@@ -1,0 +1,661 @@
+# Entries appear in this order within each section. Add new entries above older ones.
+- type: journal
+  authors:
+    - name: X. Huang
+      trainee: true
+    - name: C. Ding
+      trainee: true
+    - name: Y. Sun
+      trainee: true
+    - name: S. Huang
+    - name: A. Cioncolini
+    - name: D. Padovani
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: 'Large-eddy simulation of the FDA benchmark blood pump: validation against experiments and implications
+    for turbulent flow mechanisms'
+  curly_quotes: true
+  year: 2026
+  journal: Artificial Organs
+  volume: '50'
+  issue: '10'
+  pages: 1346-1359
+  doi: 10.1111/aor.70190
+  preprint: https://arxiv.org/abs/2604.15869
+
+- type: journal
+  authors:
+    - name: Y. Sun
+      trainee: true
+    - name: C. Ding
+      trainee: true
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: 'Half-explicit Runge-Kutta integrators for variational multiscale turbulence modeling: Toward higher-order
+    accuracy in space and time'
+  year: 2026
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '456'
+  pages: '118930'
+  doi: 10.1016/j.cma.2026.118930
+  preprint: https://arxiv.org/abs/2512.06626
+
+- type: journal
+  authors:
+    - name: A.L. Brown
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: D.B. Ennis
+    - name: A.L. Marsden
+  title: 'Cardiac mechanics modeling: recent developments and current challenges'
+  year: 2026
+  journal: 'Journal of Elasticity: The Physical and Mathematical Science of Solids'
+  volume: '158'
+  pages: '28'
+  doi: 10.1007/s10659-026-10204-5
+  preprint: https://arxiv.org/abs/2509.07971
+
+- type: journal
+  authors:
+    - name: C. Zhao
+      trainee: true
+    - name: H. Yuan
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: A framework for finite-strain viscoelasticity based on rheological representations
+  year: 2026
+  journal: International Journal of Solids and Structures
+  volume: '330'
+  pages: '113893'
+  doi: 10.1016/j.ijsolstr.2026.113893
+  preprint: https://arxiv.org/abs/2508.14518
+
+- type: journal
+  authors:
+    - name: J. Guan
+      trainee: true
+    - name: X. Li
+    - name: H. Yuan
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: Hyperelastic modeling based on generalized Landau invariants and multi-stage calibration method
+  year: 2026
+  journal: Journal of the Mechanics and Physics of Solids
+  volume: '206'
+  pages: '106338'
+  doi: 10.1016/j.jmps.2025.106338
+  preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5237348
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: C. Zhao
+      trainee: true
+    - name: J. Guan
+      trainee: true
+  title: Modeling finite viscoelasticity based on the Green-Naghdi kinematic assumption and generalized strains
+  year: 2026
+  journal: Journal of the Mechanics and Physics of Solids
+  volume: '206'
+  pages: '106346'
+  doi: 10.1016/j.jmps.2025.106346
+  preprint: https://arxiv.org/pdf/2501.11947.pdf
+
+- type: journal
+  authors:
+    - name: X. Yue
+      trainee: true
+    - name: J. Huang
+      trainee: true
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: 'Fluid-structure interaction analysis for abdominal aortic aneurysms: the role of multi-layered tissue
+    architecture and intraluminal thrombus'
+  year: 2025
+  journal: Frontiers in Bioengineering and Biotechnology
+  volume: '13'
+  pages: '1519608'
+  doi: 10.3389/fbioe.2025.1519608
+
+- type: journal
+  authors:
+    - name: Y. Sun
+      trainee: true
+    - name: J. Huang
+      trainee: true
+    - name: Q. Lu
+      trainee: true
+    - name: X. Yue
+      trainee: true
+    - name: X. Huang
+      trainee: true
+    - name: W. He
+    - name: Y. Shi
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: 'Modeling fibrous tissue in vascular fluid-structure interaction: a morphology-based pipeline and biomechanical
+    significance'
+  year: 2025
+  journal: International Journal for Numerical Methods in Biomedical Engineering
+  volume: '41'
+  issue: '1'
+  pages: e3892
+  doi: 10.1002/cnm.3892
+  preprint: https://arxiv.org/pdf/2406.07064.pdf
+
+- type: journal
+  authors:
+    - name: Y. Sun
+      trainee: true
+    - name: Q. Lu
+      trainee: true
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: A parallel solver framework for fully implicit monolithic fluid-structure interaction
+  year: 2025
+  journal: Acta Mechanica Sinica
+  volume: '41'
+  pages: '324074'
+  doi: 10.1007/s10409-024-24074-x
+  preprint: https://arxiv.org/pdf/2206.06996.pdf
+
+- type: journal
+  authors:
+    - name: X. Li
+    - name: D. Zhang
+    - name: J. Guan
+      trainee: true
+    - name: J. Liu
+      is_self: true
+    - name: H. Yuan
+      corresponding: true
+  title: 'Magneto-viscoelastic rod model for hard-magnetic soft rods under 3D large deformation: Theory and numerical
+    implementation'
+  year: 2024
+  journal: International Journal of Solids and Structures
+  volume: '305'
+  pages: '113101'
+  doi: 10.1016/j.ijsolstr.2024.113101
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: J. Guan
+      trainee: true
+    - name: C. Zhao
+      trainee: true
+    - name: J. Luo
+      trainee: true
+  title: 'A continuum and computational framework for viscoelastodynamics: III. A nonlinear theory'
+  year: 2024
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '430'
+  pages: '117248'
+  doi: 10.1016/j.cma.2024.117248
+  preprint: https://arxiv.org/pdf/2405.03090
+
+- type: journal
+  authors:
+    - name: X. Li
+    - name: W. Yu
+    - name: X. Zhu
+    - name: J. Liu
+      is_self: true
+    - name: H. Yuan
+      corresponding: true
+  title: 'Geometrically exact 3D arbitrarily curved rod theory for dynamic analysis: Application to predicting
+    the motion of hard-magnetic soft robotic arm'
+  year: 2024
+  journal: Applied Mathematical Modelling
+  volume: '134'
+  pages: 71-96
+  doi: 10.1016/j.apm.2024.05.044
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: J. Guan
+      trainee: true
+  title: 'A continuum and computational framework for viscoelastodynamics: II. Strain-driven and energy-momentum
+    consistent schemes'
+  year: 2023
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '417'
+  pages: '116308'
+  doi: 10.1016/j.cma.2023.116308
+  preprint: https://arxiv.org/pdf/2305.15812.pdf
+
+- type: journal
+  authors:
+    - name: X. Li
+    - name: W. Yu
+    - name: J. Liu
+    - name: X. Zhu
+    - name: H. Wang
+    - name: X. Sun
+    - name: J. Liu
+      is_self: true
+    - name: H. Yuan
+      corresponding: true
+  title: A mechanics model of hard-magnetic soft beam with deformable cross-section under three-dimensional large
+    deformation
+  year: 2023
+  journal: International Journal of Solids and Structures
+  volume: '279'
+  pages: '112344'
+  doi: 10.1016/j.ijsolstr.2023.112344
+
+- type: journal
+  authors:
+    - name: J. Guan
+      trainee: true
+    - name: H. Yuan
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: A structure-preserving integrator for incompressible finite elastodynamics based on a grad-div stabilized
+    mixed formulation with particular emphasis on stretch-based material models
+  year: 2023
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '414'
+  pages: '116145'
+  doi: 10.1016/j.cma.2023.116145
+  preprint: https://arxiv.org/pdf/2302.12371.pdf
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+  title: On the design of non-singular, energy-momentum consistent integrators for nonlinear dynamics using energy
+    splitting and perturbation techniques
+  year: 2023
+  journal: Journal of Computational Physics
+  volume: '487'
+  pages: '112177'
+  doi: 10.1016/j.jcp.2023.112177
+  preprint: https://arxiv.org/pdf/2212.09099.pdf
+
+- type: journal
+  authors:
+    - name: I.S. Lan
+    - name: J. Liu
+      is_self: true
+    - name: W. Yang
+    - name: J. Zimmermann
+    - name: D.B. Ennis
+    - name: A.L. Marsden
+      corresponding: true
+  title: Validation of the reduced unified continuum formulation against in vitro 4D-flow MRI
+  year: 2023
+  journal: Annals of Biomedical Engineering
+  volume: '51'
+  pages: 377-393
+  doi: 10.1007/s10439-022-03038-4
+  preprint: https://arxiv.org/pdf/2203.00721.pdf
+
+- type: journal
+  authors:
+    - name: W. Yu
+    - name: X. Li
+    - name: D. Chen
+    - name: J. Liu
+    - name: J. Su
+    - name: J. Liu
+      is_self: true
+    - name: C. Cao
+    - name: H. Yuan
+      corresponding: true
+  title: A minimally-designed soft crawling robot for robust locomotion in unstructured pipes
+  year: 2022
+  journal: Bioinspiration & Biomimetics
+  volume: '17'
+  pages: '056001'
+  doi: 10.1088/1748-3190/ac7492
+
+- type: journal
+  authors:
+    - name: I.S. Lan
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: W. Yang
+    - name: A.L. Marsden
+  title: A reduced unified continuum formulation for vascular fluid-structure interaction
+  year: 2022
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '394'
+  pages: '114852'
+  doi: 10.1016/j.cma.2022.114852
+  preprint: https://arxiv.org/abs/2110.08391
+
+- type: journal
+  authors:
+    - name: I.S. Lan
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: W. Yang
+    - name: A.L. Marsden
+  title: Numerical investigation of abdominal aortic aneurysmal hemodynamics using the reduced unified continuum
+    formulation for vascular fluid-structure interaction
+  year: 2022
+  journal: Forces in Mechanics
+  volume: '7'
+  pages: '100089'
+  doi: 10.1016/j.finmec.2022.100089
+  preprint: https://arxiv.org/abs/2201.04016
+  space_before_preprint: true
+
+- type: journal
+  omit_serial_comma: true
+  authors:
+    - name: X. Li
+    - name: W. Yu
+    - name: M. Baghaee
+    - name: C. Cao
+    - name: D. Chen
+    - name: J. Liu
+      is_self: true
+    - name: H. Yuan
+      corresponding: true
+  title: Geometrically Exact Finite Element Formulation for Tendon-Driven Continuum Robots
+  year: 2022
+  journal: Acta Mechanica Solida Sinica
+  volume: '35'
+  pages: 552-570
+  doi: 10.1007/s10338-022-00311-w
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: M. Latorre
+    - name: A.L. Marsden
+  title: 'A continuum and computational framework for viscoelastodynamics: I. Finite deformation linear models'
+  year: 2021
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '385'
+  pages: '114059'
+  doi: 10.1016/j.cma.2021.114059
+  preprint: https://arxiv.org/abs/2101.10439
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: W. Yang
+    - name: I.S. Lan
+    - name: A.L. Marsden
+  title: 'Reprint of: Fluid-structure interaction modeling of blood flow in the pulmonary arteries using the unified
+    continuum and variational multiscale formulation'
+  year: 2021
+  journal: Mechanics Research Communications
+  volume: '112'
+  pages: '103704'
+  doi: 10.1016/j.mechrescom.2021.103704
+  preprint: https://arxiv.org/abs/2002.01525
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+    - name: I.S. Lan
+    - name: A.L. Marsden
+  title: Mathematical modeling of the vascular system
+  year: 2021
+  journal: Notices of the American Mathematical Society
+  volume: '68'
+  pages: 707-720
+  doi: 10.1090/noti2278
+  preprint: https://arxiv.org/abs/2102.11064
+  space_before_preprint: true
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: A.L. Marsden
+  title: Corrigendum to 'A unified continuum and variational multiscale formulation for fluids, solids, and fluid-structure
+    interaction' [Comput. Methods Appl. Mech. Engrg. 337 (2018) 549–597]
+  year: 2021
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '375'
+  pages: '113520'
+  doi: 10.1016/j.cma.2020.113520
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: I.S. Lan
+    - name: O.Z. Tikenogullari
+    - name: A.L. Marsden
+  title: A note on the accuracy of the generalized-α scheme for the incompressible Navier-Stokes equations
+  year: 2021
+  journal: International Journal for Numerical Methods in Engineering
+  volume: '122'
+  pages: 638-651
+  doi: 10.1002/nme.6550
+  preprint: https://arxiv.org/abs/2002.01098
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: W. Yang
+    - name: I.S. Lan
+    - name: A.L. Marsden
+  title: Fluid-structure interaction modeling of blood flow in the pulmonary arteries using the unified continuum
+    and variational multiscale formulation
+  year: 2020
+  journal: Mechanics Research Communications
+  volume: '107'
+  pages: '103556'
+  doi: 10.1016/j.mechrescom.2020.103556
+  preprint: https://arxiv.org/abs/2002.01525
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: W. Yang
+    - name: M. Dong
+    - name: A.L. Marsden
+  title: The nested block preconditioning technique for the incompressible Navier-Stokes equations with emphasis
+    on hemodynamic simulations
+  year: 2020
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '367'
+  pages: '113122'
+  doi: 10.1016/j.cma.2020.113122
+  preprint: https://arxiv.org/abs/1911.10814
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: A.L. Marsden
+    - name: Z. Tao
+  title: An energy-stable mixed formulation for isogeometric analysis of incompressible hyper-elastodynamics
+  year: 2019
+  journal: International Journal for Numerical Methods in Engineering
+  volume: '120'
+  pages: 937-963
+  doi: 10.1002/nme.6165
+  preprint: https://arxiv.org/abs/1812.11216
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: A.L. Marsden
+  title: A robust and efficient iterative method for hyper-elastodynamics with nested block preconditioning
+  year: 2019
+  journal: Journal of Computational Physics
+  volume: '383'
+  pages: 72-93
+  doi: 10.1016/j.jcp.2019.01.019
+  preprint: https://arxiv.org/abs/1809.06350
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: A.L. Marsden
+  title: A unified continuum and variational multiscale formulation for fluids, solids, and fluid-structure interaction
+  year: 2018
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '337'
+  pages: 549-597
+  doi: 10.1016/j.cma.2018.03.045
+  preprint: https://arxiv.org/abs/1711.01322
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: C.M. Landis
+    - name: H. Gomez
+    - name: T.J.R. Hughes
+  title: 'Liquid-Vapor Phase Transition: Thermomechanical Theory, Entropy Stable Numerical Formulation, and Boiling
+    Simulations'
+  year: 2015
+  journal: Computer Methods in Applied Mechanics and Engineering
+  volume: '297'
+  pages: 476-553
+  doi: 10.1016/j.cma.2015.09.007
+  doi_url: http://www.sciencedirect.com/science/article/pii/S0045782515003011
+  preprint: http://www.ices.utexas.edu/media/reports/2015/1514.pdf
+  links:
+    - label: slides
+      url: https://www.dropbox.com/s/9il60m89g2o7rq7/talk2016.pdf?dl=0
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: H. Gomez
+    - name: J.A. Evans
+    - name: T.J.R. Hughes
+    - name: C.M. Landis
+  title: 'Functional Entropy Variables: A New Methodology for Deriving Thermodynamically Consistent Algorithms
+    for Complex Fluids, with Particular Reference to the Isothermal Navier-Stokes-Korteweg Equations'
+  year: 2013
+  journal: Journal of Computational Physics
+  volume: '248'
+  pages: 47-86
+  doi: 10.1016/j.jcp.2013.04.005
+  doi_url: http://www.sciencedirect.com/science/article/pii/S0021999113002544
+  preprint: http://www.ices.utexas.edu/media/reports/2012/1243.pdf
+
+- type: journal
+  authors:
+    - name: J. Liu
+      is_self: true
+      corresponding: true
+    - name: L. Dede
+    - name: J.A. Evans
+    - name: M.J. Borden
+    - name: T.J.R. Hughes
+  title: 'Isogeometric analysis of the advective Cahn-Hilliard equation: Spinodal decomposition under shear flow'
+  year: 2013
+  journal: Journal of Computational Physics
+  volume: '242'
+  pages: 321-350
+  doi: 10.1016/j.jcp.2013.02.008
+  doi_url: http://www.sciencedirect.com/science/article/pii/S0021999113001186
+  preprint: http://www.ices.utexas.edu/media/reports/2012/1212.pdf
+
+- type: journal
+  omit_serial_comma: true
+  authors:
+    - name: H. Guan
+    - name: Y. Jiao
+    - name: J. Liu
+      is_self: true
+    - name: Y. Tang
+      corresponding: true
+  title: Explicit Symplectic Methods for the Nonlinear Schrodinger Equation.
+  omit_comma_after_title: true
+  year: 2009
+  journal: Communications in Computational Physics
+  volume: '6'
+  pages: 639-654
+  links:
+    - label: Link
+      url: http://www.global-sci.org/oldweb/cicp/issue/FULLPDF/6/639/paper.pdf
+
+- type: chapter
+  authors:
+    - name: J. Liu
+      is_self: true
+  title: Thermal convection in the van der Waals fluid.
+  omit_comma_after_title: true
+  year: 2018
+  details: in Frontiers in Computational Fluid-Structure Interaction and Flow Simulation, Research from Lead Investigators
+    under Forty - 2018, edited by T.E. Tezduyar, Springer,
+  doi: 10.1007/978-3-319-96469-0_9
+  doi_url: https://link.springer.com/chapter/10.1007%2F978-3-319-96469-0_9
+  preprint: http://arxiv.org/abs/1809.01120
+
+- type: chapter
+  join_first_link: true
+  authors:
+    - name: J. Liu
+      is_self: true
+    - name: T.J.R. Hughes
+  title: Isogeometric Phase-field Simulation of Boiling
+  year: 2015
+  details: in Advances in Computational Fluid-Structure Interaction and Flow Simulation, A Tribute to Tayfun Tezduyar
+    on the Occasion of his 60th Birthday, edited by K. Takizawa and Y. Bazilevs, Springer,
+  period_after_year: true
+  doi: 10.1007/978-3-319-40827-9_17
+  doi_url: http://link.springer.com/chapter/10.1007%2F978-3-319-40827-9_17
+
+- type: misc
+  authors:
+    - name: Echocardiography and Cardiovascular Imaging Group of Chinese College of Cardiovascular Physicians
+        and the Editorial Board of Chinese Journal of Interventional Cardiology
+  title: Chinese expert consensus on the clinical pathway of coronary computed tomography angiography-derived
+    fractional flow reserve
+  year: 2023
+  journal: Chinese Journal of Interventional Cardiology
+  volume: '31'
+  issue: '4'
+  pages: 241-251
+  doi: 10.3969/j.issn.1004-8812.2023.04.001
+
+- type: dissertation
+  title: Thermodynamically consistent modeling and simulation of multiphase flows
+  details: Ph.D. Dissertation, The University of Texas at Austin,
+  year: 2014
+  links:
+    - label: Link
+      url: https://repositories.lib.utexas.edu/handle/2152/28353
+      title: Thermodynamically consistent modeling and simulation of multiphase flows

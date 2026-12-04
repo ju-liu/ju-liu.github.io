@@ -1,0 +1,56 @@
+{%- assign pub = include.pub -%}
+{%- assign related = include.related -%}
+<p>
+  {%- for author in pub.authors -%}
+    {%- unless forloop.first -%}
+      {%- if forloop.last -%}
+        {%- if forloop.length > 2 and pub.omit_serial_comma != true -%}{{ ', and ' }}
+        {%- else -%}{{ ' and ' }}
+        {%- endif -%}
+      {%- else -%}{{ ', ' }}
+      {%- endif -%}
+    {%- endunless -%}
+    {%- if author.is_self and related != true -%}<strong>{%- endif -%}
+    {%- if author.trainee and related != true -%}<u>{%- endif -%}
+    {{- author.name | escape -}}
+    {%- if author.trainee and related != true -%}</u>{%- endif -%}
+    {%- if author.is_self and related != true -%}</strong>{%- endif -%}
+    {%- if author.corresponding -%}*{%- endif -%}
+  {%- endfor -%}
+  {%- if pub.authors -%}{{ ', ' }}{%- endif -%}
+
+  {%- if pub.type == 'dissertation' -%}
+    {{- pub.title | escape -}}{{ '. ' }}
+  {%- else -%}
+    {%- if pub.curly_quotes -%}“{{ pub.title | escape }}”
+    {%- else -%}"{{ pub.title | escape }}"
+    {%- endif -%}
+    {%- unless pub.omit_comma_after_title -%},{%- endunless -%}{{ ' ' }}
+  {%- endif -%}
+  {%- if pub.journal -%}
+    {%- if related -%}<em>{%- endif -%}
+    {{- pub.journal | escape -}}
+    {%- if related -%}</em>{%- endif -%}
+    {{- ', ' }}{{ pub.volume | escape }}
+    {%- if pub.issue -%}({{ pub.issue | escape }}){%- endif -%}
+    :{{- pub.pages | escape -}}{{ ', ' }}{{ pub.year }}.
+  {%- else -%}
+    {{- pub.details | escape }} {{ pub.year }}
+    {%- if pub.period_after_year -%}.{%- endif -%}
+  {%- endif -%}
+
+  {%- unless pub.join_first_link -%}{{ ' ' }}{%- endunless -%}
+  {%- if pub.doi -%}
+    {%- assign doi_url = pub.doi | prepend: 'https://doi.org/' -%}
+    [<a href="{{ pub.doi_url | default: doi_url | escape }}">{% if related %}link{% else %}DOI:{{ pub.doi | escape }}{% endif %}</a>]
+  {%- endif -%}
+  {%- unless related -%}
+    {%- if pub.preprint -%}
+      {%- if pub.doi and pub.space_before_preprint -%}{{ ' ' }}{%- endif -%}
+      [<a href="{{ pub.preprint | escape }}">preprint</a>]
+    {%- endif -%}
+    {%- for link in pub.links -%}
+      [<a href="{{ link.url | escape }}"{% if link.title %} title="{{ link.title | escape }}"{% endif %}>{{ link.label | escape }}</a>]
+    {%- endfor -%}
+  {%- endunless -%}
+</p>

@@ -1,0 +1,9 @@
+{%- assign member = include.member -%}
+<p>
+  {{- member.name | escape }} ({{ member.role | escape -}}
+  {%- if member.co_advisor -%}, co-advised with {{ member.co_advisor | escape }}{%- endif -%}
+  {%- if member.education -%}, {{ member.education | escape }}{%- endif -%}
+  {%- if member.period -%}, {{ member.period | escape }}{%- endif -%}
+  )
+  {%- if member.description -%}{{ ' ' }}{{ member.description | escape }}{%- endif -%}
+</p>

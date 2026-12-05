@@ -41,51 +41,17 @@ description: Biography and research group of Ju Liu.
   <h3>Research Group Members</h3>
   <img  class="img-responsive" alt="Research group hiking in January 2026" src="/img/2026-01.jpg">
   
-  <p>Sun, Yu (Administrative Associate) Group organization.</p>
-
-  <p>Meng, Xiangyu (Administrative Associate) Group organization.</p>
-
-  <p>Zhou, Guo (Postdoctoral scholar, PhD@Hunan University, Fall 2026 - present) Cardiovascular biomechanics.</p>
-  
-  <p>Sun, Yujie (PhD student in MAE, MS@SUSTech, Fall 2022 - present) Fluid-structure interaction.</p>
-  
-  <p>Ding, Chi (PhD student in MAE, MS@Clarkson, Fall 2024 - present) Fluid-structure interaction and medical devices.</p>
-  
-  <p>Huang, Xuanming (PhD student in MAE, MS@SUSTech, Fall 2025 - present) Computational fluid dynamics and high-performance computing.</p>
-
-  <p>Huang, Denghui (PhD student in MAE, MS@Lanzhou University, Fall 2026 - present) Solid mechanics.</p>
-
-  <p>Fu, Wanxi (MS student in MAE, BS@SUSTech, Fall 2026 - present) Solid mechanics.</p>
-
-  <p>Hou, Ruhai (MS student in MAE, BS@Xi'an University of Architecture and Technology, Fall 2026 - present) Solid mechanics.</p>
-
-  <p>Wu, Honglin (MS student in MAE, BS@SUSTech, Fall 2026 - present) Fluid-structure interaction.</p>
-  
-  <p>Liu, Bo (MS student in MAE, co-advised with Prof. Cioncolini@GTIIT, BS@SUSTech, Fall 2024 - present) Experimental fluid mechanics</p>
-
-  <p>Ou, Jinsheng (MS student in MAE, co-advised with Prof. Li@GTIIT, BS@Changsha Institute of Tech., Fall 2025 - present) Experimental fluid mechanics</p>
+  {% assign members = site.data.members | where: 'status', 'current' %}
+  {% for member in members %}
+    {% include member.html member=member %}
+  {% endfor %}
 
   <h3>Alumni</h3>
-  <p>Guan, Jiashen (PhD student in MAE, 2021 - 2025) Postdoc at Eastern Institute of Technology.</p>
-  
-  <p>Huang, Xuanming (MS student in MAE, 2022 - 2025) PhD student at SUSTech</p>
-  
-  <p>Huang, Jiayi (MS student in MAE, 2021 - 2024) BYD Auto Co., Ltd.</p>
+  {% assign alumni = site.data.members | where: 'status', 'alumni' %}
+  {% for member in alumni %}
+    {% include member.html member=member %}
+  {% endfor %}
 
-  <p>Lu, Qingshuang (MS student in MAE, 2021 - 2024) BYD Auto Co., Ltd.</p>
-  
-  <p>Su, Yuzhang (MS student in MAE, 2021 - 2024) China Railway</p>
-
-  <p>Zhao, Chongran (MS and BS in MAE, 2021 - 2026) PhD studnet at Brown University</p>
-  
-  <p>Yue, Xinhai (MS and BS in MAE, 2021 - 2026) BYD Auto Co., Ltd.</p>
-  
-  <p>Fang, Jincheng (MS student in MAE, co-advised with Prof. Padovani@GTIIT, 2023 - 2026) Bekaert Co. Ltd.</p>
-
-  <p>Lu, Haoyang (MS student in MAE, co-advised with Prof. Cioncolini@GTIIT, 2023 - 2026) research assistant at National University of Defense Technology</p>
-  
-  <p>Hu, Wen (MS student in MAE, co-advised with Prof. Wang@GTIIT, BS@SUSTech, 2023 - 2026)</p>
-  
   <h3>Pictures</h3>
   <img  class="img-responsive" alt="lunch-at-villasimius"
   src="/img/villasimius.jpeg" style="width: 500px; margin-inline: auto;">

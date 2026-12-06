@@ -4,7 +4,7 @@ title: About | Ju Liu
 description: Biography and research group of Ju Liu.
 ---
 <div class="cv">
-  <!-- <a href="/files/CV.pdf" class="btn btn-default pull-right"
+  <!-- <a href="{{ '/files/CV.pdf' | relative_url }}" class="btn btn-default pull-right"
        title="Download CV as PDF">Download CV</a> -->
   <div itemscope itemtype="http://data-vocabulary.org/Person">
     <address>
@@ -39,7 +39,7 @@ description: Biography and research group of Ju Liu.
   <p>2007 First Class National Scholarship, Ministry of Education of P.R.China</p>
 
   <h3>Research Group Members</h3>
-  <img  class="img-responsive" alt="Research group hiking in January 2026" src="/img/2026-01.jpg">
+  <img  class="img-responsive" alt="Research group hiking in January 2026" src="{{ '/img/2026-01.jpg' | relative_url }}">
   
   {% assign members = site.data.members | where: 'status', 'current' %}
   {% for member in members %}
@@ -54,11 +54,11 @@ description: Biography and research group of Ju Liu.
 
   <h3>Pictures</h3>
   <img  class="img-responsive" alt="lunch-at-villasimius"
-  src="/img/villasimius.jpeg" style="width: 500px; margin-inline: auto;">
+  src="{{ '/img/villasimius.jpeg' | relative_url }}" style="width: 500px; margin-inline: auto;">
   <p>Lunch with Xinhai Yue and Yujie Sun at VOI Tanka Village resort in Villasimius, Sardinia, Italy.</p>
 
   <img class="img-responsive" alt="Ju Liu and Xuanming Huang at the CMBBE Conference"
-    src="/img/barcelona-2025.jpeg" style="width: 500px; margin-inline: auto;">
+    src="{{ '/img/barcelona-2025.jpeg' | relative_url }}" style="width: 500px; margin-inline: auto;">
   <p>With Xuanming Huang at the 2025 CMBBE Conference in Barcelona, Spain.</p>
 
 </div>

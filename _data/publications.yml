@@ -681,3 +681,15 @@
   details: Patent No. ZL 2023 1 1432045.1, granted on June 23,
   year: 2026
   period_after_year: true
+
+- type: software_copyright
+  title: High-Performance Multiphysics Analysis Software (高性能多物理场分析软件, PERIGEE) V1.0
+  details: Software copyright registration No. 2026SR0170347 (copyright holder is Southern University of Science and Technology), registered on January 27,
+  year: 2026
+  period_after_year: true
+
+- type: software_copyright
+  title: High-Performance Isogeometric Analysis Software (高性能等几何分析软件, MixPERIGEE) V1.0
+  details: Software copyright registration No. 2025SR1300175 (copyright holder is Southern University of Science and Technology), registered on July 18,
+  year: 2025
+  period_after_year: true

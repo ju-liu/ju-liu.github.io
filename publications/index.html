@@ -27,6 +27,12 @@ description: Publications of Ju Liu.
     {% include publication.html pub=patent %}
   {% endfor %}
 
+  <h2>Software Copyright Registrations</h2>
+  {% assign software_copyrights = site.data.publications | where: 'type', 'software_copyright' %}
+  {% for registration in software_copyrights %}
+    {% include publication.html pub=registration %}
+  {% endfor %}
+
   <h2>Misc</h2>
   {% assign miscellaneous = site.data.publications | where: 'type', 'misc' %}
   {% for paper in miscellaneous %}

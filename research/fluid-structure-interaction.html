@@ -1,0 +1,38 @@
+---
+layout: default
+title: Fluid–structure interaction
+description: Unified continuum formulations, monolithic solvers, and patient-specific vascular fluid–structure interaction.
+related_publications:
+  - 10.1016/j.cma.2018.03.045
+  - 10.1007/s10409-024-24074-x
+  - 10.1016/j.cma.2020.113122
+  - 10.1016/j.cma.2022.114852
+  - 10.1002/cnm.3892
+---
+
+<div class="cv">
+
+<p>
+My research on fluid–structure interaction (FSI) starts from the observation that fluid and solid dynamics share the same balance laws and differ primarily in their constitutive descriptions. We develop a unified continuum formulation based on the Gibbs free energy, treating pressure as a primitive variable in both fluids and solids. This provides a common mathematical framework for compressible and incompressible materials and allows the residual-based variational multiscale (VMS) method and the first-order generalized-α scheme to be applied consistently to both subproblems. Within a boundary-fitted arbitrary Lagrangian–Eulerian (ALE) setting, we construct monolithic FSI formulations that enforce velocity continuity and traction equilibrium in the variational sense while allowing pressure to jump across the fluid–solid interface.
+</p>
+
+<p>
+Another focus of my research is the development of robust and scalable solution strategies for fully implicit monolithic FSI. A segregated predictor multi-corrector algorithm separates the displacement and mesh-motion updates from the coupled balance equations, yielding an elliptic mesh-motion problem and a velocity–pressure system with a two-by-two block structure analogous to that encountered in computational fluid dynamics (CFD). We exploit this structure to develop nested block preconditioners that approximate the action of the Schur complement through Krylov iterations without explicitly forming the dense matrix. This strategy accommodates the effects of fluid convection, structural stiffness, and coupling with reduced models at outflow boundaries. In representative FSI benchmarks, including flow-induced vibration, the parallel solver exhibits robustness over a range of physical and numerical parameters and strong and weak scaling performance comparable to that of a CFD solver.
+</p>
+
+<!-- Suggested figure: vortex structures in the FSI-PfS-1a benchmark
+     (Sun et al., Acta Mechanica Sinica, 2025, Fig. 12). -->
+
+<p>
+An important application of this framework is the study of vascular hemodynamics and biomechanics. For small wall deformations, we derive a reduced unified continuum formulation in which the inertia and stiffness of a thin elastic wall enter the fluid variational formulation through boundary integrals, eliminating the need for fluid mesh motion. To resolve the mechanical response of the arterial wall in greater detail, we also develop an image-based modeling pipeline for three-dimensional, fiber-reinforced vascular tissues, including conforming mesh generation, morphology-based fiber orientation assignment, and tissue prestressing. Our studies of patient-specific vascular geometries highlight the importance of constitutive modeling in FSI: arterial deformation and intramural stress distributions are particularly sensitive to the anisotropic material response, even when the computed hemodynamic quantities are relatively insensitive in the cases considered.
+</p>
+
+<!-- Suggested figure: patient-specific abdominal aorta showing fiber
+     architecture or intramural stresses (Sun et al., IJNMBE, 2025,
+     Figs. 21 and 25). -->
+
+<p>Related Publications</p>
+
+{% include related-publications.html %}
+
+</div>
